@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11131b"><title>Pages Lab — проверка публикации</title>
+<style>
+:root{color-scheme:dark;--bg:#11131b;--line:#30384a;--text:#f4f6fb;--muted:#a4aec0;--accent:#aa91ff;--green:#65d6a5}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 82% 0%,#413568 0,transparent 37%),radial-gradient(ellipse at 0 100%,#1b4240 0,transparent 32%),var(--bg);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.shell{width:min(1060px,calc(100% - 40px));margin:auto;padding:28px 0 42px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:82px}
+.brand{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:750;letter-spacing:.12em}.mark{width:40px;height:40px;display:grid;place-items:center;border:1px solid #6b5b9e;border-radius:13px;background:linear-gradient(145deg,#9278e8,#5947a8);font-size:20px}
+.status{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #31584d;border-radius:999px;color:#a3edca;background:#19332c;font-size:11px;font-weight:750;letter-spacing:.08em}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+main{max-width:780px}.eyebrow{display:flex;align-items:center;gap:10px;color:#c9baff;font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:1px;background:var(--accent)}
+h1{margin:18px 0;font-size:clamp(42px,7vw,72px);line-height:1.04;letter-spacing:-.055em}h1 span{color:#bba8ff}.intro{max-width:650px;margin:0;color:var(--muted);font-size:17px;line-height:1.8}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:48px}.card{padding:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1d2332ed,#171b27ed);box-shadow:0 18px 60px #00000020}
+.card h2{margin:0 0 6px;font-size:15px}.muted{margin:0;color:var(--muted);font-size:13px}.host{display:flex;align-items:center;gap:10px;margin-top:22px;padding:13px 14px;border:1px solid #334056;border-radius:12px;background:#121723;color:#dbe4f3;font:12px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin-top:21px}button{border:0;border-radius:11px;padding:12px 16px;color:#181426;background:var(--accent);font:inherit;font-size:12px;font-weight:800;cursor:pointer}button:hover{filter:brightness(1.09)}.counter{color:var(--muted);font-size:12px}
+.checks{display:grid;gap:17px;margin-top:21px}.check{display:flex;align-items:flex-start;gap:12px}.check-icon{width:22px;height:22px;display:grid;place-items:center;flex:0 0 auto;border-radius:7px;color:var(--green);background:#1d3b32;font-size:12px;font-weight:900}.check strong{display:block;font-size:13px}.check small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+footer{display:flex;justify-content:space-between;gap:14px;margin-top:30px;padding-top:20px;border-top:1px solid #293142;color:#8691a5;font-size:12px}a{color:#cbbdff;text-decoration:none}a:hover{text-decoration:underline}
+@media(max-width:680px){.shell{width:min(100% - 30px,1060px)}header{margin-bottom:58px}.grid{grid-template-columns:1fr}.card{padding:20px}footer{flex-direction:column}}
+</style></head>
+<body><div class="shell">
+<header><div class="brand"><div class="mark" aria-hidden="true">⌁</div><span>PAGES LAB</span></div><div class="status"><span class="status-dot"></span> STATIC HOSTING</div></header>
+<main><div class="eyebrow">Deployment smoke test</div>
+<h1>Проверяем публикацию.<br><span>Без отдельного сервера.</span></h1>
+<p class="intro">Это тестовая страница, размещённая на GitHub Pages. Она нужна, чтобы проверить публичную ссылку, загрузку стилей, адаптивную вёрстку и работу JavaScript.</p>
+<section class="grid" aria-label="Результаты проверки">
+<article class="card"><h2>Текущее окружение</h2><p class="muted">Адрес страницы, открытой в браузере</p>
+<div class="host"><span aria-hidden="true" style="color:var(--green)">✓</span><span id="host">Определяем адрес…</span></div>
+<div class="actions"><button id="test-button" type="button">Проверить JavaScript</button><span class="counter" id="counter" aria-live="polite">Нажатий: 0</span></div></article>
+<article class="card"><h2>Что проверяем</h2><p class="muted">Базовые элементы статического сайта</p><div class="checks">
+<div class="check"><span class="check-icon">✓</span><div><strong>HTML загружается</strong><small>Страница доступна через GitHub Pages</small></div></div>
+<div class="check"><span class="check-icon">✓</span><div><strong>CSS подключён</strong><small>Макет адаптируется под экран</small></div></div>
+<div class="check"><span class="check-icon">✓</span><div><strong>JavaScript активен</strong><small>Кнопка проверяет обработчик событий</small></div></div>
+</div></article></section></main>
+<footer><span>Pages Lab · Тестовая публикация</span><span>Работает на <a href="https://pages.github.com/" target="_blank" rel="noreferrer">GitHub Pages</a></span></footer>
+</div>
+<script>
+const host=document.getElementById("host"),button=document.getElementById("test-button"),counter=document.getElementById("counter");let clicks=0;
+host.textContent=window.location.host||"Локальный запуск";
+button.addEventListener("click",()=>{clicks+=1;counter.textContent="Нажатий: "+clicks;button.textContent="JavaScript работает ✓";});
+</script></body></html>
